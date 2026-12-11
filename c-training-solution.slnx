@@ -7,4 +7,5 @@
   <Project Path="02-arithmetic-calculator/02-arithmetic-calculator.vcxproj" />
   <Project Path="03-digit-analyzer/03-digit-analyzer.vcxproj" />
   <Project Path="04-rectangle-calculator/04-rectangle-calculator.vcxproj" />
+  <Project Path="05-time-converter/05-time-converter.vcxproj" />
 </Solution>
