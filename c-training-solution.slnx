@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="01-user-profile/01-user-profile.vcxproj" />
+  <Project Path="02-arithmetic-calculator/02-arithmetic-calculator.vcxproj" />
+  <Project Path="03-digit-analyzer/03-digit-analyzer.vcxproj" />
+  <Project Path="04-rectangle-calculator/04-rectangle-calculator.vcxproj" />
+</Solution>
